@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> This repository has been archived and is no longer maintained.
+> The code is provided for historical reference and may contain unpatched or unknown vulnerabilities.
+> It should not be used in production systems.
+
 # Q-BEEP - Quantum Bayesian Error Mitigation Employing Poisson Modelling
 ## Published : ISCA 2023,  https://dl.acm.org/doi/abs/10.1145/3579371.3589043
 
